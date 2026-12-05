@@ -1,5 +1,6 @@
 # Multi-Agent Research System
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://multiagentresearchsystem-rf9duk6mv3swuscnhszrzo.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![LangChain](https://img.shields.io/badge/Framework-LangChain-1C3C3C)
@@ -7,6 +8,14 @@
 ![Tavily](https://img.shields.io/badge/Search-Tavily-0F172A)
 
 An automated research assistant that converts a topic into a structured, reviewed research report. Two LangChain agents and two LLM chains work in sequence to search the web, read the most relevant source, write the report, and critique it. A Streamlit interface shows each stage running live.
+
+## Live Demo
+
+The application is deployed on Streamlit Community Cloud:
+
+**[Open the live application](https://multiagentresearchsystem-rf9duk6mv3swuscnhszrzo.streamlit.app/)**
+
+If the app has been idle, it may show a "wake up" button. Select it and wait a few seconds.
 
 ## Overview
 
