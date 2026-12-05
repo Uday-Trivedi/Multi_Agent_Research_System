@@ -187,14 +187,6 @@ Enter a topic when prompted. The output of each stage is printed to the terminal
 - Run history is kept only for the current browser session. Persistent storage would allow reports to be revisited later.
 - Possible deployment targets are Streamlit Community Cloud or a Docker container.
 
-## Troubleshooting
-
-| Issue | Likely cause and fix |
-|-------|----------------------|
-| A stage fails with an authentication error | The API key is missing or incorrect. Check `TAVILY_API_KEY` and `GOOGLE_API_KEY` in `.env`. |
-| `ModuleNotFoundError` | The virtual environment is not active, or dependencies are not installed. Run `pip install -r requirements.txt`. |
-| Scraped content is empty or shows an error message | The site blocked the request, timed out, or relies on JavaScript. Try a different topic or source. |
-| Requests fail with rate-limit errors | The API quota has been reached. Wait and retry, or check the plan limits for the service. |
 
 ## Author
 
