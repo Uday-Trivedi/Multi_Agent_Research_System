@@ -194,7 +194,6 @@ Enter a topic when prompted. The output of each stage is printed to the terminal
 - The critic is an LLM judgement and does not verify claims against sources. Automated citation checking would improve reliability.
 - Stages run sequentially, and a typical run takes about a minute.
 - Run history is kept only for the current browser session. Persistent storage would allow reports to be revisited later.
-- Possible deployment targets are Streamlit Community Cloud or a Docker container.
 
 
 ## Author
