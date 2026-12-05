@@ -31,11 +31,11 @@ The user enters a topic. The system returns:
 
 **Figure 1. Pipeline status and run summary.** Each stage reports its state and execution time. The summary shows total time, report length, and stages completed.
 
-![Pipeline overview](assets/demo-overview.png)
+![Pipeline overview](demo-overview.png)
 
 **Figure 2. Generated report.** The report tab renders the Writer Chain output, with the critic review, search results, and scraped source available in separate tabs.
 
-![Generated report](assets/demo-report.png)
+![Generated report](demo-report.png)
 
 ## Architecture
 
