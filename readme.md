@@ -202,4 +202,3 @@ Enter a topic when prompted. The output of each stage is printed to the terminal
 Integrated M.Tech (Software Engineering), VIT Chennai
 
 - LinkedIn: [linkedin.com/in/udaytrivedi-2b62a7293](https://www.linkedin.com/in/udaytrivedi-2b62a7293)
-- GitHub: [github.com/Uday-Trivedi](https://github.com/Uday-Trivedi)
