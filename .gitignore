@@ -1,0 +1,11 @@
+# Virtual environment
+.venv/
+venv/
+Multi_Agent_System/
+
+# API keys and secrets
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
